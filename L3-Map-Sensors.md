@@ -14,7 +14,8 @@ The ZED SDK is compatible with Windows and Linux. It can run on any PC that meet
  http://auto.gasgoo.com/News/2017/12/07081040104070029093C601.shtml 
 （2）通过客户端采集数据为新地图生成以及地图更新提供支持 ；
 （3）轻量数据，客户端采集的数据为30KB/km，猜测数据量小应该是在客户端直接生成了矢量数据（具体包含哪些数据有待确认）
-（4）云端实现了高度自动化的生产系统，目前系统自动化程度接近100\%。自动化要素内容不明确
+（4）云端实现了高度自动化的生产系统，目前系统自动化程度接近100\%。自动化要素内容不明确  
+
 2.1 mono cam + TX2
 ![dm01](http://cateye-tile.oss-cn-beijing.aliyuncs.com/imagebed/IMG_1114.JPG)
 ![dm02](http://cateye-tile.oss-cn-beijing.aliyuncs.com/imagebed/IMG_1115.JPG)
